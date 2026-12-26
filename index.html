@@ -1,53 +1,217 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cloud Computing Portfolio</title>
+    <title>Vrunda Patel | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h2>Cloud Portfolio</h2>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-        </nav>
-    </header>
+<header>
+    <a href="#home" class="logo">VP<span>.</span></a>
 
-    <section id="home" class="hero">
-        <h1>Welcome to My Cloud Portfolio</h1>
-        <p>Learning Cloud Computing and Cloud Technologies.</p>
-        <a href="#projects" class="btn">View My Projects</a>
-    </section>
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#internship">Internship</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>I am a Computer Engineering student interested
-        in Cloud Computing and Technology.</p>
-    </section>
+    <button id="themeBtn" aria-label="Toggle theme">☼</button>
+    <button id="menuBtn" aria-label="Open menu">☰</button>
+</header>
 
-    <section id="skills">
-        <h2>My Skills</h2>
-        <p>Cloud Computing | AWS Basics | GitHub | HTML Basics</p>
-    </section>
+<section class="hero" id="home">
+    <div class="hero-text">
+        <p class="tag">COMPUTER ENGINEERING STUDENT</p>
+        <h1>Hello, I'm<br><span>Vrunda Patel.</span></h1>
+        <h2>Exploring Cloud Computing & Security.</h2>
 
-    <section id="projects">
-        <h2>My Projects</h2>
-        <div class="project-card">
-            <h3>Cloud Website Deployment</h3>
-            <p>My first cloud hosting and deployment project.</p>
+        <p class="description">
+            I am a Diploma Computer Engineering student interested
+            in Cloud Computing and Security. I enjoy learning new
+            technologies and improving my practical knowledge.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">Explore Projects ↗</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
         </div>
-    </section>
 
-    <footer>
-        <p>My Cloud Computing Portfolio</p>
-    </footer>
+        <p class="location">Surat, Gujarat, India</p>
+    </div>
 
-    <script src="script.js"></script>
+    <div class="hero-image">
+        <img src="assets/profile.jpg" alt="Vrunda Patel">
+        <div class="image-label">Curious by nature. Always learning.</div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <p class="tag">01 / ABOUT ME</p>
+    <h2>About <span>Me</span></h2>
+
+    <p>
+        I am pursuing a Diploma in Computer Engineering at
+        Shree Dhanvantary College of Engineering and Technology
+        under Gujarat Technological University.
+    </p>
+
+    <p>
+        My current career interest is Cloud Computing, with a
+        related interest in Security. I have practical exposure
+        to AWS EC2, S3 and IAM through internship training.
+    </p>
+
+    <div class="stats">
+        <div><h3>8.65</h3><p>Current CGPA</p></div>
+        <div><h3>2027</h3><p>Expected Completion</p></div>
+        <div><h3>Surat</h3><p>Gujarat, India</p></div>
+    </div>
+</section>
+
+<section id="skills" class="section">
+    <p class="tag">02 / MY TOOLKIT</p>
+    <h2>Skills & <span>Technologies</span></h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Cloud Computing</h3>
+            <p>Basic cloud computing concepts and services.</p>
+        </div>
+        <div class="card">
+            <h3>AWS Services</h3>
+            <p>Practical exposure to EC2, S3 and IAM.</p>
+        </div>
+        <div class="card">
+            <h3>Web Fundamentals</h3>
+            <p>Basic HTML and CSS knowledge.</p>
+        </div>
+        <div class="card">
+            <h3>Development Tools</h3>
+            <p>GitHub and Visual Studio Code.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <p class="tag">03 / MY WORK</p>
+    <h2>Featured <span>Projects</span></h2>
+
+    <div class="project">
+        <div>
+            <p class="tag">PROJECT 01</p>
+            <h3>Cloud Website Deployment</h3>
+            <p>
+                A personal portfolio website published using
+                GitHub Pages to understand static website hosting
+                and deployment.
+            </p>
+            <p class="tech">HTML · CSS · GitHub Pages</p>
+            <a href="https://github.com/vrundapatel-24/cloud-website-deployment-"
+               target="_blank">View Repository ↗</a>
+        </div>
+    </div>
+
+    <div class="project">
+        <div>
+            <p class="tag">PROJECT 02</p>
+            <h3>Digital Student Resource Portal</h3>
+            <p>
+                An academic project focused on organizing student
+                notes, practical files and learning resources.
+            </p>
+            <p class="tech">HTML · CSS · JavaScript</p>
+            <p class="status">Currently in development</p>
+            <a href="https://github.com/vrundapatel-24/digital-student-resource-portal"
+               target="_blank">View Repository ↗</a>
+        </div>
+    </div>
+</section>
+
+<section id="education" class="section">
+    <p class="tag">04 / ACADEMIC BACKGROUND</p>
+    <h2>My <span>Education</span></h2>
+
+    <div class="card">
+        <p class="tag">2024 - 2027</p>
+        <h3>Diploma in Computer Engineering</h3>
+        <p>Shree Dhanvantary College of Engineering and Technology</p>
+        <p>Gujarat Technological University (GTU)</p>
+        <h3>CGPA: 8.65</h3>
+    </div>
+</section>
+
+<section id="internship" class="section">
+    <p class="tag">05 / PRACTICAL EXPERIENCE</p>
+    <h2>My <span>Internship</span></h2>
+
+    <div class="card">
+        <p class="tag">15 JUNE - 30 JUNE 2026</p>
+        <h3>AWS Cloud Computing Intern</h3>
+        <p>SkillDisha TechLab</p>
+        <p>
+            Completed a 15-day internship with practical exposure
+            to Amazon EC2, Amazon S3 and AWS IAM.
+        </p>
+    </div>
+</section>
+
+<section id="certificates" class="section">
+    <p class="tag">06 / COURSES & LEARNING</p>
+    <h2>My <span>Certificates</span></h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Build with Amazon EC2</h3>
+            <p>AWS Training & Certification · 12 August 2026</p>
+        </div>
+
+        <div class="card">
+            <h3>AWS for Beginners</h3>
+            <p>Simplilearn SkillUp · 1 August 2026</p>
+        </div>
+
+        <div class="card">
+            <h3>Introduction to Cloud Computing</h3>
+            <p>Simplilearn SkillUp · 17 April 2026</p>
+        </div>
+
+        <div class="card">
+            <h3>Innovating with Google Cloud AI</h3>
+            <p>Simplilearn / Google Cloud · 28 March 2026</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section contact">
+    <p class="tag">07 / GET IN TOUCH</p>
+    <h2>Let's Start a <span>Conversation.</span></h2>
+
+    <p>Interested in learning opportunities and connecting with people in technology.</p>
+
+    <a class="btn" href="mailto:vrundapatel508@gmail.com">
+        Email Me ↗
+    </a>
+
+    <div class="social">
+        <a href="https://www.linkedin.com/in/vrunda-patel-50a147425/"
+           target="_blank">LinkedIn</a>
+
+        <a href="https://github.com/vrundapatel-24"
+           target="_blank">GitHub</a>
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="year"></span> Vrunda Patel. Personal Portfolio.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
